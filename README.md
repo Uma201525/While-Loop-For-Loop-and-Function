@@ -3,16 +3,6 @@
 A beginner-friendly collection of Python mini-projects demonstrating **while loops with control statements**, **for loops**, and **functions**.
 
 ---
-
-## Table of Contents
-
-1. [Number Guessing Game (While Loop & Control Statements)](#1-number-guessing-game-while-loop--control-statements)
-2. [Multiplication Table Generator (For Loop)](#2-multiplication-table-generator-for-loop)
-3. [BMI Calculator (Functions)](#3-bmi-calculator-functions)
-4. [How to Run](#how-to-run)
-
----
-
 ## 1. Number Guessing Game (While Loop & Control Statements)
 
 This project demonstrates how to use `while` loops, `if/elif/else` conditionals, `try/except` error handling, and control statements (`break` and `continue`) to build an interactive guessing game.
